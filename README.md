@@ -2,7 +2,6 @@
 
 Este repositório contém minhas implementações de estruturas de dados clássicas em **C++**.
 
----
 
 ## ⚠️ Disclaimer
 
